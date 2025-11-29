@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Database Burung TN Matalawa</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Database Burung TN Matalawa</h1>
+      <p class="subtitle">Konservasi Satwa Liar dalam Kawasan SPTN 3 Matawai Lapau</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h2>Jelajahi, Kenali, Lestarikan</h2>
+        <p>Portal edukasi interaktif untuk fauna Sumba — khususnya burung endemik.</p>
+        <div class="icons">
+          <a href="/peta.html" class="icon">Peta</a>
+          <a href="/satwa.html" class="icon">Satwa</a>
+          <a href="/profil.html" class="icon">Profil</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="preview">
+      <h3>Contoh Spesies</h3>
+      <div id="cards" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Seksi Pengelolaan Taman Nasional Wilayah 3 Matawai Lapau</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/js/map.js"></script>
+  <script>
+  // load sample cards from species.json
+  fetch('/data/species.json').then(r=>r.json()).then(list=>{
+    const cards = document.getElementById('cards');
+    list.slice(0,8).forEach(s=>{
+      const div = document.createElement('div');
+      div.className='card';
+      div.innerHTML = `
+        <img src="${s.photo}" alt="${s.nama_ind}" />
+        <div class="card-body">
+          <h4>${s.nama_ind}</h4>
+          <em>${s.nama_ilmiah}</em>
+          <p>IUCN: ${s.status_iucn} ${s.endemik? '• Endemik Sumba':''}</p>
+        </div>`;
+      cards.appendChild(div);
+    });
+  });
+  </script>
+</body>
+</html>

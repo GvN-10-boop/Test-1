@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Satwa — TN Matalawa</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header"><div class="container"><h1>Satwa Penting TN Matalawa</h1></div></header>
+  <main class="container">
+    <div id="list" class="list"></div>
+  </main>
+  <footer class="site-footer"><div class="container">Seksi Pengelolaan Taman Nasional Wilayah 3 Matawai Lapau</div></footer>
+  <script>
+    fetch('/data/species.json').then(r=>r.json()).then(list=>{
+      const el = document.getElementById('list');
+      list.forEach(s=>{
+        const item = document.createElement('div');
+        item.className='list-item';
+        item.innerHTML = `<div class="left"><img src="${s.photo}" alt="${s.nama_ind}" /></div>
+        <div class="right"><h3>${s.nama_ind} <small><em>${s.nama_ilmiah}</em></small></h3>
+        <p>IUCN: ${s.status_iucn} • ${s.peran || ''}</p>
+        <p>Sebaran: ${s.sebaran || s.resorts.join(', ')}</p></div>`;
+        el.appendChild(item);
+      });
+    });
+  </script>
+</body>
+</html>

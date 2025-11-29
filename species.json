@@ -1,0 +1,318 @@
+[
+  {
+    "id": 45,
+    "family": "Psittacidae",
+    "nama_ind": "Kakatua Sumba",
+    "nama_ilmiah": "Cacatua sulphurea citrinocristata",
+    "nama_eng": "Yellow-crested Cockatoo",
+    "status_iucn": "CR",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti",
+      "Tawui"
+    ],
+    "habitat": "Hutan primer & sekunder",
+    "ancaman": "Perdagangan ilegal, kehilangan habitat",
+    "photo": "/assets/images/species/kakatua_sumba.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.6,
+        -9.6
+      ]
+    },
+    "sebaran": "Wanggameti, Tawui",
+    "peran": "Penyebar biji"
+  },
+  {
+    "id": 68,
+    "family": "Bucerotidae",
+    "nama_ind": "Julang Sumba",
+    "nama_ilmiah": "Rhyticeros everetti",
+    "nama_eng": "Sumba Hornbill",
+    "status_iucn": "EN",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti",
+      "Tawui"
+    ],
+    "habitat": "Hutan primer & tebing",
+    "ancaman": "Perburuan, kehilangan habitat",
+    "photo": "/assets/images/species/julang_sumba.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.58,
+        -9.62
+      ]
+    },
+    "sebaran": "Wanggameti, Tawui",
+    "peran": "Penyebar biji besar"
+  },
+  {
+    "id": 56,
+    "family": "Strigidae",
+    "nama_ind": "Pungguk Sumba",
+    "nama_ilmiah": "Ninox sumbaensis",
+    "nama_eng": "Little Sumba Hawk-Owl",
+    "status_iucn": "VU",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan lembab",
+    "ancaman": "Kehilangan habitat",
+    "photo": "/assets/images/species/ninox_sumbaensis.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.57,
+        -9.59
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Predator malam"
+  },
+  {
+    "id": 47,
+    "family": "Psittacidae",
+    "nama_ind": "Nuri Bayan (Sumba)",
+    "nama_ilmiah": "Eclectus roratus cornelia",
+    "nama_eng": "Eclectus parrot (subsp.)",
+    "status_iucn": "EN",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan",
+    "ancaman": "Perdagangan ilegal",
+    "photo": "/assets/images/species/eclectus_cornelia.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.55,
+        -9.63
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Penyebar biji"
+  },
+  {
+    "id": 34,
+    "family": "Columbidae",
+    "nama_ind": "Walik Rawamanu",
+    "nama_ilmiah": "Ptilinopus dohertyi",
+    "nama_eng": "Red-naped Fruit Dove",
+    "status_iucn": "EN",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan primer",
+    "ancaman": "Fragmentasi habitat",
+    "photo": "/assets/images/species/ptilinopus_dohertyi.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.56,
+        -9.62
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Disperser biji"
+  },
+  {
+    "id": 23,
+    "family": "Turnidae",
+    "nama_ind": "Gemak Sumba",
+    "nama_ilmiah": "Turnix everetti",
+    "nama_eng": "Sumba Buttonquail",
+    "status_iucn": "NT",
+    "endemik": true,
+    "resorts": [
+      "Tandula Jangga"
+    ],
+    "habitat": "Savana & semak",
+    "ancaman": "Kebakaran lahan",
+    "photo": "/assets/images/species/turnix_everetti.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.65,
+        -9.7
+      ]
+    },
+    "sebaran": "Tandula Jangga",
+    "peran": "Pemakan biji kecil"
+  },
+  {
+    "id": 57,
+    "family": "Strigidae",
+    "nama_ind": "Pungguk Wengi",
+    "nama_ilmiah": "Ninox rudolfi",
+    "nama_eng": "Brown Hawk-Owl",
+    "status_iucn": "EN",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan",
+    "ancaman": "Perburuan",
+    "photo": "/assets/images/species/ninox_rudolfi.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.59,
+        -9.6
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Predator malam"
+  },
+  {
+    "id": 33,
+    "family": "Columbidae",
+    "nama_ind": "Punai Sumba",
+    "nama_ilmiah": "Treron teysmannii",
+    "nama_eng": "Sumba Green Pigeon",
+    "status_iucn": "VU",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti",
+      "Tandula Jangga"
+    ],
+    "habitat": "Rawa & hutan sekunder",
+    "ancaman": "Perburuan",
+    "photo": "/assets/images/species/treron_teysmannii.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.6,
+        -9.6
+      ]
+    },
+    "sebaran": "Wanggameti,Tandula Jangga",
+    "peran": "Penyebar biji"
+  },
+  {
+    "id": 76,
+    "family": "Campephagidae",
+    "nama_ind": "Kepudangsungu Sumba",
+    "nama_ilmiah": "Coracina dohertyi",
+    "nama_eng": "Pale-shouldered Cicadabird",
+    "status_iucn": "VU",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan pegunungan",
+    "ancaman": "Perubahan lahan",
+    "photo": "/assets/images/species/coracina_dohertyi.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.52,
+        -9.62
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Pemakan serangga"
+  },
+  {
+    "id": 78,
+    "family": "Turdidae",
+    "nama_ind": "Anis Nusatenggara",
+    "nama_ilmiah": "Zoothera dohertyi",
+    "nama_eng": "Chestnut-backed Thrush",
+    "status_iucn": "EN",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan lebat",
+    "ancaman": "Perburuan",
+    "photo": "/assets/images/species/zoothera_dohertyi.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.57,
+        -9.63
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Pemakan mollusca"
+  },
+  {
+    "id": 11,
+    "family": "Dicaeidae",
+    "nama_ind": "Cabai Sumba",
+    "nama_ilmiah": "Dicaeum vulneratum",
+    "nama_eng": "Sumba Flowerpecker",
+    "status_iucn": "NT",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan",
+    "ancaman": "Fragmentasi",
+    "photo": "/assets/images/species/dicaeum_vulneratum.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.58,
+        -9.61
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Penyerbuk"
+  },
+  {
+    "id": 12,
+    "family": "Nectariniidae",
+    "nama_ind": "Burung Madu Sumba",
+    "nama_ilmiah": "Cinnyris buettikoferi",
+    "nama_eng": "Sumba Sunbird",
+    "status_iucn": "NT",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti",
+      "Tandula Jangga"
+    ],
+    "habitat": "Hutan terbuka",
+    "ancaman": "Perubahan lahan",
+    "photo": "/assets/images/species/cinnyris_buettikoferi.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.6,
+        -9.58
+      ]
+    },
+    "sebaran": "Wanggameti,Tandula Jangga",
+    "peran": "Penyerbuk"
+  },
+  {
+    "id": 15,
+    "family": "Dicruridae",
+    "nama_ind": "Srigunting Sumba",
+    "nama_ilmiah": "Dicrurus densus sumbae",
+    "nama_eng": "Sumba Drongo",
+    "status_iucn": "LC",
+    "endemik": true,
+    "resorts": [
+      "Wanggameti"
+    ],
+    "habitat": "Hutan & savana",
+    "ancaman": "Konversi lahan",
+    "photo": "/assets/images/species/dicrurus_densus.jpg",
+    "geo": {
+      "type": "Point",
+      "coordinates": [
+        119.56,
+        -9.6
+      ]
+    },
+    "sebaran": "Wanggameti",
+    "peran": "Pengontrol serangga"
+  }
+]
